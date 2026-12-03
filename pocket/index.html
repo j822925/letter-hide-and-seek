@@ -21,6 +21,7 @@ body.focus-mode{overflow:hidden}.focus-mode .stage{position:fixed;inset:0;z-inde
 @media(max-height:540px) and (orientation:landscape){.focus-mode .stage{padding:10px 18px}.focus-mode .stage-top{margin-bottom:5px}.focus-mode .card-controls{margin-top:8px;grid-template-columns:44px 1fr 44px;max-width:410px}.focus-mode .next-button,.focus-mode .square-button{height:40px;border-radius:12px}.focus-mode .below-card{display:none}.focus-mode .flashcard{padding:0}.focus-mode .glyphs svg{height:100%;max-width:40vw}}
 @media(max-width:720px) and (max-height:760px){.shell{padding-top:14px;padding-bottom:12px}main{padding:17px 0 12px;gap:14px}h1{font-size:23px;line-height:1.4;margin-bottom:0}.lead{display:none}.settings{margin-top:14px}.case-option{min-height:44px;padding:7px 5px}.order-row{margin-top:9px}.flashcard{height:clamp(205px,34svh,250px)}.stage-top{margin-bottom:8px}.card-controls{margin-top:18px}.below-card{margin-top:13px}footer{display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+.shared-records{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#e4ecd9;border:1px solid #cad8bc;border-radius:17px;padding:13px 18px;margin-top:24px;text-decoration:none;line-height:1.6}.shared-records strong{font-size:15px}.shared-records span{font-size:12px;color:#53664e}.shared-records:hover{background:#dbe7cd}.focus-mode .shared-records{display:none}@media(max-width:720px){.shared-records{display:block;padding:11px 14px;margin-top:19px}.shared-records strong{font-size:14px}.shared-records span{display:block;font-size:12px}}
 </style>
 </head>
 <body>
@@ -40,6 +41,7 @@ body.focus-mode{overflow:hidden}.focus-mode .stage{position:fixed;inset:0;z-inde
  <div class="brand"><div class="logo" aria-hidden="true"><span>Aa</span></div><div><div class="brand-name">字母口袋</div><div class="brand-sub">LETTER POCKET</div></div></div>
  <div class="header-actions"><button class="pill" id="language" aria-label="Switch to English">EN</button><button class="pill" id="help" aria-label="使用說明 Help"><svg class="icon"><use href="#i-help"/></svg><span class="help-label" data-t="help">使用說明</span></button></div>
 </header>
+<a class="shared-records" href="https://letter-pocket-classroom.j822925.chatgpt.site"><strong>共用學習紀錄 · Shared records</strong><span>老師登入，記錄學生的大小寫進度 · Teacher sign-in</span></a>
 <main>
  <section class="intro" aria-label="Flashcard settings">
   <div class="eyebrow">LITTLE LETTERS, BIG ADVENTURES</div>
